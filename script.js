@@ -1124,3 +1124,74 @@ if (gardenArt) {
     showcase();
   }
 }
+
+// Case study: image carousel (prev/next)
+document.querySelectorAll('.cuapts-carousel').forEach((carousel) => {
+  const slides = Array.from(carousel.querySelectorAll('.cuapts-carousel__slide'));
+  const caption = carousel.querySelector('.cuapts-carousel__caption');
+  const count = carousel.querySelector('.cuapts-carousel__count');
+  let index = 0;
+
+  const show = (next) => {
+    index = (next + slides.length) % slides.length;
+    slides.forEach((slide, i) => slide.classList.toggle('is-active', i === index));
+    caption.textContent = slides[index].dataset.caption;
+    if (count) count.textContent = `${index + 1} / ${slides.length}`;
+    // Warm the neighbouring slide so the next click is instant
+    const upcoming = slides[(index + 1) % slides.length];
+    if (upcoming.loading === 'lazy') upcoming.loading = 'eager';
+  };
+
+  carousel.querySelectorAll('.cuapts-carousel__btn').forEach((btn) => {
+    btn.addEventListener('click', () => show(index + Number(btn.dataset.dir)));
+  });
+
+  carousel.tabIndex = 0;
+  carousel.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') show(index + 1);
+    if (e.key === 'ArrowLeft') show(index - 1);
+  });
+});
+
+// Case study: side nav that tracks the current section
+const sideNav = document.querySelector('.cs-sidenav');
+
+if (sideNav) {
+  const links = Array.from(sideNav.querySelectorAll('a'));
+  const sections = links.map((link) => document.querySelector(link.getAttribute('href')));
+  links.forEach((link, i) => {
+    link.style.setProperty('--i', i);
+    link.style.setProperty('--r', links.length - 1 - i);
+  });
+  let ticking = false;
+
+  const update = () => {
+    ticking = false;
+    const line = window.innerHeight * 0.35;
+    let active = 0;
+    sections.forEach((section, i) => {
+      if (section && section.getBoundingClientRect().top <= line) active = i;
+    });
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    if (atBottom) active = sections.length - 1;
+    links.forEach((link, i) => {
+      link.classList.toggle('is-active', i === active);
+      if (i === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    // Show the nav once the reader reaches the first section
+    const first = sections[0];
+    sideNav.classList.toggle('is-visible', !!first && first.getBoundingClientRect().top <= line);
+  };
+
+  const onScroll = () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(update);
+    }
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+}

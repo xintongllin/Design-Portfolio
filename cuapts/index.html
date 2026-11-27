@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.css?v=2">
 </head>
 <body class="page--white">
   <div class="page">
@@ -32,6 +32,20 @@
       </nav>
       <div class="nav-divider"><hr></div>
     </header>
+
+    <nav class="cs-sidenav" aria-label="On this page">
+      <ul>
+        <li><a href="#context"><span class="cs-sidenav__label">Context</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#problem"><span class="cs-sidenav__label">Problem</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#solution"><span class="cs-sidenav__label">Solution</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#user-research"><span class="cs-sidenav__label">User Research</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#market-research"><span class="cs-sidenav__label">Market Research</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#key-insights"><span class="cs-sidenav__label">Key Insights</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#design-decisions"><span class="cs-sidenav__label">Design Decisions</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#final-designs"><span class="cs-sidenav__label">Final Designs</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#reflection"><span class="cs-sidenav__label">Reflection</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+      </ul>
+    </nav>
 
     <main class="cuapts-case-study">
       <div class="cuapts-hero-band">
@@ -74,46 +88,59 @@
         </div>
 
         <!-- Context -->
-        <section class="cuapts-section reveal" style="margin-top: 49px;">
+        <section class="cuapts-section reveal" id="context" style="margin-top: 49px;">
           <div class="cuapts-section-head">
             <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Context</p>
             <h2 class="cuapts-h2">What is CUApts</h2>
           </div>
           <p class="cuapts-body-text">A tool that helps Cornell students navigate off-campus housing by browsing listings, comparing options, and reading real apartment reviews. It brings housing information into one place so students can make more informed decisions about where to live in Ithaca.</p>
           <div class="cuapts-context-image">
-            <img src="../assets/cuapts-what-is.png" alt="CUApts app screenshot">
+            <img src="../assets/cuapts-what-is.png" alt="CUApts app shown on a laptop and phone">
           </div>
-          <p class="cuapts-body-text">In Fall 2025, CUApts aims to move beyond housing discovery toward a more holistic housing planning experience. I designed a Saved Folders system that allows students to organize apartments, add notes, and share folders with roommates, supporting more personalized and collaborative decision-making.</p>
         </section>
 
         <!-- Problem -->
-        <section class="cuapts-section reveal">
+        <section class="cuapts-section reveal" id="problem">
           <div class="cuapts-section-head">
             <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Problem</p>
             <h2 class="cuapts-h2">Students need more than saved listings</h2>
           </div>
-          <p class="cuapts-body-text">While CUApts makes it easy to discover and bookmark apartments, it offers limited support once students start comparing options and coordinating with roommates. As a result, the housing search process lacks:</p>
+          <p class="cuapts-body-text">CUApts makes it easy to discover and save apartments, but offers limited support when students begin comparing options and coordinating with roommates.</p>
           <div class="cuapts-benefit-row">
             <div class="cuapts-benefit-item">
               <img src="../assets/cuapts-icon-organization.svg" alt="" class="cuapts-benefit-icon">
               <p class="cuapts-benefit-title">Organization</p>
-              <p class="cuapts-benefit-desc">Saved apartments live in a single flat list, making it hard to categorize, prioritize, or track progress.</p>
+              <p class="cuapts-benefit-desc">Hard to sort and prioritize saved apartments</p>
             </div>
             <div class="cuapts-benefit-item">
               <img src="../assets/cuapts-icon-collaboration.svg" alt="" class="cuapts-benefit-icon">
               <p class="cuapts-benefit-title">Collaboration</p>
-              <p class="cuapts-benefit-desc">Students can’t share saved apartments, leave notes, or coordinate decisions with roommates in one place.</p>
+              <p class="cuapts-benefit-desc">No easy way to coordinate with roommates</p>
             </div>
             <div class="cuapts-benefit-item">
               <img src="../assets/cuapts-icon-planning.svg" alt="" class="cuapts-benefit-icon">
               <p class="cuapts-benefit-title">Planning</p>
-              <p class="cuapts-benefit-desc">Bookmarks lack tools for comparison, pros and cons, or decision status, pushing users to external tools.</p>
+              <p class="cuapts-benefit-desc">Limited tools for comparing and deciding</p>
             </div>
+          </div>
+          <div class="cuapts-hmw">
+            <p>How might we help students organize and collaborate on saved apartments to make housing decisions more easily?</p>
+          </div>
+        </section>
+
+        <!-- Solution -->
+        <section class="cuapts-section reveal" id="solution">
+          <div class="cuapts-section-head">
+            <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Solution</p>
+            <h2 class="cuapts-h2">Introducing Saved Folders</h2>
+          </div>
+          <div class="cuapts-solution-frame">
+            <video class="cuapts-solution-video" src="../videos/cuapts_saved_folders_flow_v3.mp4" autoplay loop muted playsinline></video>
           </div>
         </section>
 
         <!-- User Research -->
-        <section class="cuapts-section reveal">
+        <section class="cuapts-section reveal" id="user-research">
           <div class="cuapts-section-head">
             <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">User Research</p>
             <h2 class="cuapts-h2">Students struggle to organize saved apartments</h2>
@@ -121,7 +148,7 @@
           <p class="cuapts-body-text">From my research, I found that students struggle to organize and compare apartment options over time. Many rely on external tools to manage their search and coordinate with roommates.</p>
           <div class="cuapts-research-row">
             <div class="cuapts-research-image">
-              <img src="../assets/cuapts-research-screenshot.png" alt="Apartment review screenshot">
+              <img src="../assets/cuapts-research-screenshot.png" alt="Research goals board with sticky notes">
             </div>
             <div class="cuapts-quotes">
               <img src="../assets/cuapts-quotes.png" alt="Two user quotes about losing track of saved apartments and coordinating with roommates">
@@ -130,7 +157,7 @@
         </section>
 
         <!-- Market Research -->
-        <section class="cuapts-section reveal">
+        <section class="cuapts-section reveal" id="market-research">
           <div class="cuapts-section-head">
             <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Market Research</p>
             <h2 class="cuapts-h2">Learning from existing housing platforms</h2>
@@ -145,192 +172,162 @@
               <div class="cuapts-market-point"><img src="../assets/cuapts-icon-x.svg" alt="" class="cuapts-market-point-icon"><p>No collaboration tools</p></div>
             </div>
             <div class="cuapts-market-col">
-              <img src="../assets/cuapts-photo-airbnb.png" alt="Airbnb app screenshot" class="cuapts-market-logo cuapts-market-logo--photo">
+              <img src="../assets/cuapts-photo-airbnb.png" alt="Airbnb logo" class="cuapts-market-logo cuapts-market-logo--photo">
               <p class="cuapts-market-name">Airbnb</p>
               <div class="cuapts-market-point"><img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-market-point-icon"><p>Multiple wishlists</p></div>
               <div class="cuapts-market-point"><img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-market-point-icon"><p>Shared collaboration</p></div>
               <div class="cuapts-market-point"><img src="../assets/cuapts-icon-x.svg" alt="" class="cuapts-market-point-icon"><p>Hard to move listings</p></div>
             </div>
             <div class="cuapts-market-col">
-              <img src="../assets/cuapts-photo-zillow.png" alt="Zillow app screenshot" class="cuapts-market-logo cuapts-market-logo--photo">
+              <img src="../assets/cuapts-photo-zillow.png" alt="Zillow logo" class="cuapts-market-logo cuapts-market-logo--photo">
               <p class="cuapts-market-name">Zillow</p>
               <div class="cuapts-market-point"><img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-market-point-icon"><p>Strong filters for saves</p></div>
               <div class="cuapts-market-point"><img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-market-point-icon"><p>Clear tags for comparison</p></div>
               <div class="cuapts-market-point"><img src="../assets/cuapts-icon-x.svg" alt="" class="cuapts-market-point-icon"><p>Limited organization</p></div>
             </div>
           </div>
-          <p class="cuapts-body-text">The main insight is that these platforms prioritize individual organization over collaborative planning before housing decisions.</p>
+          <p class="cuapts-body-text">Each platform offered useful ways to save and filter listings, but none fully supported the way students organize and revisit housing options over time.</p>
         </section>
 
         <!-- Key Insights -->
-        <section class="cuapts-section reveal">
+        <section class="cuapts-section reveal" id="key-insights">
           <div class="cuapts-section-head">
             <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Key Insights</p>
-            <h2 class="cuapts-h2">Housing decisions need shared planning</h2>
+            <h2 class="cuapts-h2">From our user interviews, we identified 3 key pain points</h2>
           </div>
-          <p class="cuapts-body-text">Based on an evaluation of CUApts’ current features and common student housing behaviors, these insights highlight key gaps in how users organize, plan, and decide on housing together.</p>
+          <p class="cuapts-body-text">Our interviews and evaluation of CUApts’ current experience revealed gaps in how students organize, revisit, and discuss housing options.</p>
           <div class="cuapts-insight-row">
             <div class="cuapts-insight-card">
               <img src="../assets/cuapts-icon-shared-decision.svg" alt="" class="cuapts-insight-icon">
-              <p class="cuapts-insight-title">Housing is a shared decision</p>
-              <p class="cuapts-insight-desc">Students rarely choose apartments alone and need tools that support coordination with roommates.</p>
+              <p class="cuapts-insight-title">Housing is shared</p>
+              <p class="cuapts-insight-desc">Students search with roommates but lack an easy way to organize and discuss options.</p>
             </div>
             <div class="cuapts-insight-card">
               <img src="../assets/cuapts-icon-time.svg" alt="" class="cuapts-insight-icon">
-              <p class="cuapts-insight-title">Decisions unfold over time</p>
-              <p class="cuapts-insight-desc">Students revisit listings repeatedly and need ways to compare, update, and track options across weeks.</p>
+              <p class="cuapts-insight-title">Search takes time</p>
+              <p class="cuapts-insight-desc">Students revisit listings over time and need a way to track their top options.</p>
             </div>
             <div class="cuapts-insight-card">
               <img src="../assets/cuapts-icon-tools.svg" alt="" class="cuapts-insight-icon">
-              <p class="cuapts-insight-title">Students need better tools</p>
-              <p class="cuapts-insight-desc">When planning tools are missing, students rely on external apps like notes or group chats.</p>
+              <p class="cuapts-insight-title">Students use workarounds</p>
+              <p class="cuapts-insight-desc">Students rely on notes, spreadsheets, and group chats to organize apartments.</p>
             </div>
           </div>
         </section>
 
-        <!-- Key Design Decisions -->
-        <section class="cuapts-section reveal">
+        <!-- Design Decisions -->
+        <section class="cuapts-section reveal" id="design-decisions">
           <div class="cuapts-section-head">
-            <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Key Design Decisions</p>
+            <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Design Decisions</p>
             <h2 class="cuapts-h2">Save to folder</h2>
           </div>
-          <p class="cuapts-body-text">To support the new Saved Folders feature, I explored different interaction patterns for saving apartments. The goal was to allow users to save listings quickly while minimizing confusion and accidental actions during browsing.</p>
+          <p class="cuapts-body-text">To support the new Saved Folders feature, I explored different interaction patterns for saving apartments. The goal was to make saving quick and intuitive while reducing confusion and accidental actions during browsing.</p>
 
-          <div class="cuapts-iteration-row">
-            <div class="cuapts-iteration-image">
-              <img src="../assets/cuapts-wireframe-checkbox.png" alt="Checkbox save interaction wireframe">
+          <div class="cuapts-option-row">
+            <div class="cuapts-option">
+              <div class="cuapts-option-image">
+                <img src="../assets/cuapts-wireframe-checkbox.png" alt="Checkbox save interaction wireframe">
+              </div>
+              <p class="cuapts-option-heading">Checkbox exploration</p>
+              <ul class="cuapts-option-points">
+                <li><img src="../assets/whim-icon-tick-sm.svg" alt="Pro">Supports saving to multiple folders at once</li>
+                <li><img src="../assets/cuapts-icon-x.svg" alt="Con">Less familiar interaction pattern for housing apps</li>
+                <li><img src="../assets/cuapts-icon-x.svg" alt="Con">Higher risk of accidental selections while browsing</li>
+              </ul>
             </div>
-            <div class="cuapts-iteration-text">
-              <p class="cuapts-iteration-heading">Checkbox exploration</p>
-              <div class="cuapts-iteration-point">
-                <img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-iteration-icon">
-                <p>Supports saving to multiple folders at once</p>
+            <div class="cuapts-option cuapts-option--chosen">
+              <div class="cuapts-option-image">
+                <img src="../assets/cuapts-wireframe-saved-button.png" alt="Saved button interaction wireframe">
               </div>
-              <div class="cuapts-iteration-point">
-                <img src="../assets/cuapts-icon-x.svg" alt="" class="cuapts-iteration-icon">
-                <p>Less familiar pattern for housing apps</p>
-              </div>
-              <div class="cuapts-iteration-point">
-                <img src="../assets/cuapts-icon-x.svg" alt="" class="cuapts-iteration-icon">
-                <p>Higher risk of accidental selection during browsing</p>
-              </div>
+              <p class="cuapts-option-heading">Saved button</p>
+              <ul class="cuapts-option-points">
+                <li><img src="../assets/whim-icon-tick-sm.svg" alt="Pro">Provides clear saved vs. unsaved feedback</li>
+                <li><img src="../assets/whim-icon-tick-sm.svg" alt="Pro">Matches familiar saving patterns across housing and shopping apps</li>
+                <li><img src="../assets/whim-icon-tick-sm.svg" alt="Pro">Reduces accidental actions during fast scrolling</li>
+              </ul>
             </div>
           </div>
 
-          <div class="cuapts-iteration-row">
-            <div class="cuapts-iteration-image">
-              <img src="../assets/cuapts-wireframe-saved-button.png" alt="Saved button interaction wireframe">
-            </div>
-            <div class="cuapts-iteration-text">
-              <p class="cuapts-iteration-heading">Saved button (final)</p>
-              <div class="cuapts-iteration-point">
-                <img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-iteration-icon">
-                <p>Provides clear status feedback (saved vs. unsaved)</p>
-              </div>
-              <div class="cuapts-iteration-point">
-                <img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-iteration-icon">
-                <p>Matches familiar save interactions across housing and shopping apps</p>
-              </div>
-              <div class="cuapts-iteration-point">
-                <img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-iteration-icon">
-                <p>Reduces accidental actions during fast scrolling</p>
-              </div>
-            </div>
+          <div class="cuapts-chosen">
+            <p class="cuapts-chosen-title">Chosen direction: Save button interaction</p>
+            <p class="cuapts-chosen-text">I chose the Save button because it felt more familiar, gave clearer feedback, and reduced accidental selections. I accepted less flexibility in multi-folder saving to make the browsing experience faster and more intuitive.</p>
           </div>
-
-          <p class="cuapts-body-text">I chose the Save button interaction because it balanced clarity, familiarity, and error prevention, which were more critical than multi-folder saving at the moment of discovery.</p>
 
           <div class="cuapts-subsection">
             <h3 class="cuapts-h2">Save to new folder</h3>
-
-            <div class="cuapts-iteration-row">
-              <div class="cuapts-iteration-image">
-                <img src="../assets/cuapts-wireframe-inline-input.png" alt="Inline folder name input wireframe">
+            <div class="cuapts-option-row">
+              <div class="cuapts-option">
+                <div class="cuapts-option-image">
+                  <img src="../assets/cuapts-wireframe-inline-input.png" alt="Inline folder creation wireframe">
+                </div>
+                <p class="cuapts-option-heading">Inline folder creation</p>
+                <ul class="cuapts-option-points">
+                  <li><img src="../assets/whim-icon-tick-sm.svg" alt="Pro">Keeps users in the current view</li>
+                  <li><img src="../assets/cuapts-icon-x.svg" alt="Con">Creates an unexpected UI shift</li>
+                  <li><img src="../assets/cuapts-icon-x.svg" alt="Con">Increases risk of accidental input</li>
+                </ul>
               </div>
-              <div class="cuapts-iteration-text">
-                <p class="cuapts-iteration-heading">Clicking save to new folder</p>
-                <div class="cuapts-iteration-point">
-                  <img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-iteration-icon">
-                  <p>Keeps users in context without leaving the current view</p>
+              <div class="cuapts-option cuapts-option--chosen">
+                <div class="cuapts-option-image">
+                  <img src="../assets/cuapts-wireframe-modal.png" alt="Create folder modal wireframe">
                 </div>
-                <div class="cuapts-iteration-point">
-                  <img src="../assets/cuapts-icon-x.svg" alt="" class="cuapts-iteration-icon">
-                  <p>UI change feels unexpected and visually disconnected from the action</p>
-                </div>
-                <div class="cuapts-iteration-point">
-                  <img src="../assets/cuapts-icon-x.svg" alt="" class="cuapts-iteration-icon">
-                  <p>Inline text input increases risk of hesitation or misclicks during saving</p>
-                </div>
+                <p class="cuapts-option-heading">Create folder modal</p>
+                <ul class="cuapts-option-points">
+                  <li><img src="../assets/whim-icon-tick-sm.svg" alt="Pro">Uses a familiar interaction pattern</li>
+                  <li><img src="../assets/whim-icon-tick-sm.svg" alt="Pro">Keeps attention on folder creation</li>
+                  <li><img src="../assets/whim-icon-tick-sm.svg" alt="Pro">Creates a clearer, predictable flow</li>
+                </ul>
               </div>
             </div>
-
-            <div class="cuapts-iteration-row">
-              <div class="cuapts-iteration-image">
-                <img src="../assets/cuapts-wireframe-modal.png" alt="Create folder modal wireframe">
-              </div>
-              <div class="cuapts-iteration-text">
-                <p class="cuapts-iteration-heading">Create folder modal (final)</p>
-                <div class="cuapts-iteration-point">
-                  <img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-iteration-icon">
-                  <p>Uses a familiar modal pattern that clearly communicates a new step</p>
-                </div>
-                <div class="cuapts-iteration-point">
-                  <img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-iteration-icon">
-                  <p>Provides focused attention on naming the folder</p>
-                </div>
-                <div class="cuapts-iteration-point">
-                  <img src="../assets/whim-icon-tick-sm.svg" alt="" class="cuapts-iteration-icon">
-                  <p>Creates a predictable flow that feels intentional and easy to follow</p>
-                </div>
-              </div>
+            <div class="cuapts-chosen">
+              <p class="cuapts-chosen-title">Chosen direction: Create folder modal</p>
+              <p class="cuapts-chosen-text">I chose the modal because folder creation is a distinct task. Separating it from the save interaction made the flow clearer and reduced accidental actions.</p>
             </div>
           </div>
-        </section>
 
-        <!-- Design Edge Cases -->
-        <section class="cuapts-section reveal" style="margin-top: 75.8px;">
-          <div class="cuapts-edge-head">
-            <h2 class="cuapts-h2">Design Edge Cases</h2>
+          <div class="cuapts-subsection cuapts-subsection--edge">
+            <h3 class="cuapts-h2">Design Edge Cases</h3>
             <p class="cuapts-body-text">While working with the PM and TPM, we identified edge cases around viewing a folder as a collaborator versus through a shared link. Addressing these helped clarify access levels and prevent user confusion.</p>
-          </div>
-          <div class="cuapts-edge-row">
-            <div class="cuapts-edge-col">
-              <p class="cuapts-edge-label">Collaborator view</p>
-              <div class="cuapts-edge-image"><img src="../assets/cuapts-edge-collaborator.png" alt="Collaborator view of a shared folder"></div>
-            </div>
-            <div class="cuapts-edge-col">
-              <p class="cuapts-edge-label">Viewer</p>
-              <div class="cuapts-edge-image"><img src="../assets/cuapts-edge-viewer.png" alt="Read-only viewer of a shared folder"></div>
+            <div class="cuapts-edge-panel">
+              <div class="cuapts-edge-col">
+                <p class="cuapts-edge-label">Collaborator view</p>
+                <img src="../assets/cuapts-edge-collaborator.png" alt="Collaborator view of a shared folder">
+              </div>
+              <div class="cuapts-edge-col">
+                <p class="cuapts-edge-label">Viewer</p>
+                <img src="../assets/cuapts-edge-viewer.png" alt="Read-only viewer of a shared folder">
+              </div>
             </div>
           </div>
         </section>
       </div>
 
-      <div class="cuapts-final-band reveal">
+      <div class="cuapts-final-band reveal" id="final-designs">
         <div class="cuapts-final-band__inner">
-          <p class="cuapts-eyebrow cuapts-eyebrow--final"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Final Design</p>
+          <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Final Design</p>
+          <h2 class="cuapts-h2 cuapts-final-heading">My Saved Folders flow</h2>
 
-          <div class="cuapts-final-group">
-            <p class="cuapts-final-caption">Save to folder from home page and apartment page</p>
-            <div class="cuapts-final-videos">
-              <video class="cuapts-final-video" style="aspect-ratio: 385 / 579; object-position: top;" src="../videos/cuaptshomepage.MP4" autoplay loop muted playsinline></video>
-              <video class="cuapts-final-video" style="aspect-ratio: 384 / 579;" src="../videos/cuaptsapartmentpage.MP4" autoplay loop muted playsinline></video>
+          <div class="cuapts-carousel" role="region" aria-roledescription="carousel" aria-label="Saved Folders flow">
+            <div class="cuapts-carousel__viewport">
+              <img class="cuapts-carousel__slide is-active" src="../assets/cuapts-flow-1.jpg" alt="Saving an apartment to a folder from the home page" data-caption="Saving from the home page">
+              <img class="cuapts-carousel__slide" src="../assets/cuapts-flow-2.jpg" alt="Saving an apartment to a new folder" data-caption="Saving to new folder" loading="lazy">
+              <img class="cuapts-carousel__slide" src="../assets/cuapts-flow-3.jpg" alt="Save to Folder menu on an apartment page" data-caption="Saving from an apartment page" loading="lazy">
+              <img class="cuapts-carousel__slide" src="../assets/cuapts-flow-4.jpg" alt="Confirmation message after saving an apartment" data-caption="Confirmation after saving" loading="lazy">
+              <img class="cuapts-carousel__slide" src="../assets/cuapts-flow-5.jpg" alt="Saved folders overview page" data-caption="Viewing your folders" loading="lazy">
+              <img class="cuapts-carousel__slide" src="../assets/cuapts-flow-6.jpg" alt="Inside a saved folder" data-caption="Viewing a saved folder" loading="lazy">
+              <img class="cuapts-carousel__slide" src="../assets/cuapts-flow-7.jpg" alt="Folder as seen by a collaborator" data-caption="Collaborator view" loading="lazy">
+              <img class="cuapts-carousel__slide" src="../assets/cuapts-flow-8.jpg" alt="Share folder modal with roommates" data-caption="Sharing a folder with roommates" loading="lazy">
+              <img class="cuapts-carousel__slide" src="../assets/cuapts-flow-9.jpg" alt="Read-only view of a shared folder" data-caption="Viewer side" loading="lazy">
             </div>
-          </div>
-
-          <div class="cuapts-final-group">
-            <p class="cuapts-final-caption">Folders Page to create new folders and view folders created</p>
-            <div class="cuapts-final-videos">
-              <video class="cuapts-final-video" style="aspect-ratio: 395 / 560;" src="../videos/cuaptsfolderspage.MP4" autoplay loop muted playsinline></video>
-              <video class="cuapts-final-video" style="aspect-ratio: 395 / 560;" src="../videos/cuaptsfolderspage2.MP4" autoplay loop muted playsinline></video>
-            </div>
-          </div>
-
-          <div class="cuapts-final-group">
-            <p class="cuapts-final-caption">Collaborator view vs viewer side</p>
-            <div class="cuapts-final-videos">
-              <video class="cuapts-final-video" style="aspect-ratio: 395 / 486.6;" src="../videos/cuaptscollaboratorview.MP4" autoplay loop muted playsinline></video>
-              <video class="cuapts-final-video" style="aspect-ratio: 395 / 486.6;" src="../videos/cuaptsviewerside.MP4" autoplay loop muted playsinline></video>
+            <div class="cuapts-carousel__bar">
+              <p class="cuapts-carousel__caption" aria-live="polite">Saving from the home page</p>
+              <span class="cuapts-carousel__count">1 / 9</span>
+              <button class="cuapts-carousel__btn" type="button" data-dir="-1" aria-label="Previous screen">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5"/><path d="M26 18L20 24L26 30"/></svg>
+              </button>
+              <button class="cuapts-carousel__btn" type="button" data-dir="1" aria-label="Next screen">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5"/><path d="M22 18L28 24L22 30"/></svg>
+              </button>
             </div>
           </div>
         </div>
@@ -338,7 +335,7 @@
 
       <div class="cuapts-body">
         <!-- Reflection -->
-        <section class="cuapts-section cuapts-section--reflection reveal" style="margin-top: 42px;">
+        <section class="cuapts-section cuapts-section--reflection reveal" id="reflection" style="margin-top: 75px;">
           <div class="cuapts-section-head">
             <p class="cuapts-eyebrow"><img src="../assets/cuapts-eyebrow-icon.png" alt="">Reflection</p>
             <h2 class="cuapts-h2">What did I learn?</h2>
@@ -354,7 +351,6 @@
           </div>
           <p class="cuapts-reflection-caption">CUApts Team Socials</p>
         </section>
-
         <a class="case-study__back cuapts-back" href="/#work">← All work</a>
       </div>
     </main>
@@ -380,6 +376,6 @@
       </div>
     </footer>
   </div>
-  <script src="../script.js"></script>
+  <script src="../script.js?v=2"></script>
 </body>
 </html>
