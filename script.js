@@ -1139,7 +1139,9 @@ document.querySelectorAll('.cuapts-carousel').forEach((carousel) => {
     if (count) count.textContent = `${index + 1} / ${slides.length}`;
     // Warm the neighbouring slide so the next click is instant
     const upcoming = slides[(index + 1) % slides.length];
-    if (upcoming.loading === 'lazy') upcoming.loading = 'eager';
+    [upcoming, ...upcoming.querySelectorAll('img')].forEach((img) => {
+      if (img.loading === 'lazy') img.loading = 'eager';
+    });
   };
 
   carousel.querySelectorAll('.cuapts-carousel__btn').forEach((btn) => {

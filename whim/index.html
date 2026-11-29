@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../styles.css?v=3">
 </head>
 <body class="page--white">
   <div class="page">
@@ -32,6 +32,20 @@
       </nav>
       <div class="nav-divider"><hr></div>
     </header>
+
+    <nav class="cs-sidenav cs-sidenav--whim" aria-label="On this page">
+      <ul>
+        <li><a href="#context"><span class="cs-sidenav__label">Context</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#problem"><span class="cs-sidenav__label">Problem</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#solution"><span class="cs-sidenav__label">Solution</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#user-research"><span class="cs-sidenav__label">User Research</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#market-analysis"><span class="cs-sidenav__label">Market Analysis</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#ideation"><span class="cs-sidenav__label">Ideation</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#design-iterations"><span class="cs-sidenav__label">Design Iterations</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#final-design"><span class="cs-sidenav__label">Final Design</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+        <li><a href="#reflection"><span class="cs-sidenav__label">Reflection</span><span class="cs-sidenav__tick" aria-hidden="true"></span></a></li>
+      </ul>
+    </nav>
 
     <main class="whim-case-study">
       <div class="whim-hero-band">
@@ -73,7 +87,7 @@
         </div>
 
         <!-- Context -->
-        <section class="whim-section reveal">
+        <section class="whim-section reveal" id="context">
           <div class="whim-section-head">
             <p class="whim-eyebrow">Context</p>
             <h2 class="whim-h2">Student businesses are everywhere but finding them isn’t easy</h2>
@@ -85,7 +99,7 @@
         </section>
 
         <!-- Problem -->
-        <section class="whim-section reveal">
+        <section class="whim-section reveal" id="problem">
           <div class="whim-section-head">
             <p class="whim-eyebrow">Problem</p>
             <h2 class="whim-h2">How might we make student-run businesses easier to discover and trust on campus?</h2>
@@ -116,8 +130,19 @@
           </div>
         </section>
 
+        <!-- Solution -->
+        <section class="whim-section reveal" id="solution">
+          <div class="whim-section-head">
+            <p class="whim-eyebrow">Solution</p>
+            <h2 class="whim-h2">Introducing Whim</h2>
+          </div>
+          <div class="whim-solution-frame">
+            <video class="whim-solution-video" src="../videos/whim_booking_flow_v3.mp4" autoplay loop muted playsinline></video>
+          </div>
+        </section>
+
         <!-- User Research -->
-        <section class="whim-section reveal">
+        <section class="whim-section reveal" id="user-research">
           <div class="whim-section-head">
             <p class="whim-eyebrow">User Research</p>
             <h2 class="whim-h2">After 5 + user interviews across students of different majors...</h2>
@@ -145,7 +170,7 @@
         </section>
 
         <!-- Market Analysis -->
-        <section class="whim-section whim-section--market reveal">
+        <section class="whim-section whim-section--market reveal" id="market-analysis">
           <div class="whim-section-head">
             <p class="whim-eyebrow">Market Analysis</p>
             <h2 class="whim-h2">What’s already available?</h2>
@@ -189,7 +214,7 @@
         </section>
 
         <!-- Ideation -->
-        <section class="whim-section reveal">
+        <section class="whim-section reveal" id="ideation">
           <div class="whim-section-head">
             <p class="whim-eyebrow">Ideation</p>
             <h2 class="whim-h2">From ideas to early sketches</h2>
@@ -201,7 +226,7 @@
         </section>
 
         <!-- Design Iterations -->
-        <section class="whim-section reveal">
+        <section class="whim-section reveal" id="design-iterations">
           <div class="whim-section-head">
             <p class="whim-eyebrow">Design Iterations</p>
             <h2 class="whim-h2">Figuring out what works and what doesn’t</h2>
@@ -213,7 +238,7 @@
             <p class="whim-body-text">We explored two ways for users to view available appointment times: a chronological list and a monthly calendar. Each option offers a different balance between quick browsing and schedule visibility.</p>
             <div class="whim-iteration-row">
               <div class="whim-iteration-col">
-                <img class="whim-iteration-image" src="../assets/whim-bookings-list.png" alt="List-based bookings wireframe">
+                <div class="whim-iteration-frame"><img class="whim-iteration-image" src="../assets/whim-bookings-list.png" alt="List-based bookings wireframe"></div>
                 <div class="whim-iteration-point">
                   <img src="../assets/whim-icon-tick-lg.svg" alt="" class="whim-icon--tick">
                   <p>Clearly displays available time slots by day</p>
@@ -224,7 +249,7 @@
                 </div>
               </div>
               <div class="whim-iteration-col">
-                <img class="whim-iteration-image" src="../assets/whim-bookings-calendar.png" alt="Calendar-based bookings wireframe">
+                <div class="whim-iteration-frame"><img class="whim-iteration-image" src="../assets/whim-bookings-calendar.png" alt="Calendar-based bookings wireframe"></div>
                 <div class="whim-iteration-point">
                   <img src="../assets/whim-icon-tick-lg.svg" alt="" class="whim-icon--tick">
                   <p>Provides a clear overview of the full month</p>
@@ -242,7 +267,7 @@
             <p class="whim-body-text">We explored two profile page directions to better support different types of users. The first focuses on business owners showcasing their services, while the second introduces an empty state for non-business users and encourages them to start offering services.</p>
             <div class="whim-iteration-row">
               <div class="whim-iteration-col">
-                <img class="whim-iteration-image" src="../assets/whim-profile-a.png" alt="Business owner profile wireframe">
+                <div class="whim-iteration-frame"><img class="whim-iteration-image" src="../assets/whim-profile-a.png" alt="Business owner profile wireframe"></div>
                 <div class="whim-iteration-point">
                   <img src="../assets/whim-icon-tick-lg.svg" alt="" class="whim-icon--tick">
                   <p>Lets business owners clearly showcase their services</p>
@@ -253,7 +278,7 @@
                 </div>
               </div>
               <div class="whim-iteration-col">
-                <img class="whim-iteration-image" src="../assets/whim-profile-b.png" alt="Non-business user profile empty state wireframe">
+                <div class="whim-iteration-frame"><img class="whim-iteration-image" src="../assets/whim-profile-b.png" alt="Non-business user profile empty state wireframe"></div>
                 <div class="whim-iteration-point">
                   <img src="../assets/whim-icon-tick-lg.svg" alt="" class="whim-icon--tick">
                   <p>Accounts for non-business users with a clear empty state</p>
@@ -269,31 +294,54 @@
 
       </div>
 
-      <div class="whim-final-band reveal">
+      <div class="whim-final-band reveal" id="final-design">
         <div class="whim-final-band__inner">
-          <p class="whim-eyebrow whim-eyebrow--final">Final Design</p>
-          <div class="whim-final-row whim-final-row--top">
-            <div class="whim-final-col">
-              <p class="whim-final-label">Log in</p>
-              <video class="whim-final-video" src="../videos/whimlogin.MP4" autoplay loop muted playsinline></video>
-            </div>
-            <div class="whim-final-col">
-              <p class="whim-final-label">Exploring service</p>
-              <video class="whim-final-video" src="../videos/whimexploringservice.MP4" autoplay loop muted playsinline></video>
-            </div>
-            <div class="whim-final-col">
-              <p class="whim-final-label">Booking service</p>
-              <video class="whim-final-video" src="../videos/whimbookingservice.MP4" autoplay loop muted playsinline></video>
-            </div>
+          <div class="whim-section-head">
+            <p class="whim-eyebrow">Final Design</p>
+            <h2 class="whim-h2">My booking flow</h2>
           </div>
-          <div class="whim-final-row whim-final-row--bottom">
-            <div class="whim-final-col">
-              <p class="whim-final-label">Messages and user profile</p>
-              <video class="whim-final-video" src="../videos/whimmessages.MP4" autoplay loop muted playsinline></video>
+          <div class="cuapts-carousel whim-carousel" role="region" aria-roledescription="carousel" aria-label="Booking flow">
+            <div class="cuapts-carousel__viewport whim-carousel__viewport">
+              <div class="cuapts-carousel__slide whim-carousel__slide is-active" data-caption="01  Logging in">
+                <img src="../assets/whim-flow-1a.jpg" alt="Whim welcome screen with Login and Create account buttons">
+                <img src="../assets/whim-flow-1b.jpg" alt="Create an Account form with NetID email and password">
+                <img src="../assets/whim-flow-1c.jpg" alt="Interests screen asking the user to pick at least 3 categories">
+              </div>
+              <div class="cuapts-carousel__slide whim-carousel__slide" data-caption="02  Exploring the home screen">
+                <img src="../assets/whim-flow-2a.jpg" alt="Home feed with New Today, Join now, and Trending services near you" loading="lazy">
+                <img src="../assets/whim-flow-2b.jpg" alt="Choose Service step listing headshot packages with prices" loading="lazy">
+                <img src="../assets/whim-flow-2c.jpg" alt="Meal Prep by Jacob business page with Book now button" loading="lazy">
+              </div>
+              <div class="cuapts-carousel__slide whim-carousel__slide" data-caption="03  Searching for a service">
+                <img src="../assets/whim-flow-3a.jpg" alt="Search screen with most booked businesses and discovery suggestions" loading="lazy">
+                <img src="../assets/whim-flow-3b.jpg" alt="Search results for nails with filter chips" loading="lazy">
+                <img src="../assets/whim-flow-3c.jpg" alt="Nails by Cindy business page with reviews and photos" loading="lazy">
+              </div>
+              <div class="cuapts-carousel__slide whim-carousel__slide" data-caption="04  Booking a service">
+                <img src="../assets/whim-flow-4a.jpg" alt="Choose Service step with nail services and prices" loading="lazy">
+                <img src="../assets/whim-flow-4b.jpg" alt="Booking step with March calendar and available times" loading="lazy">
+                <img src="../assets/whim-flow-4c.jpg" alt="Checkout step summarizing the service, date, and time" loading="lazy">
+              </div>
+              <div class="cuapts-carousel__slide whim-carousel__slide" data-caption="05  Business owner profile">
+                <img src="../assets/whim-flow-5a.jpg" alt="Business owner profile showing a photo grid" loading="lazy">
+                <img src="../assets/whim-flow-5b.jpg" alt="Business owner Listings tab with editable services" loading="lazy">
+                <img src="../assets/whim-flow-5c.jpg" alt="Edit profile modal over the business profile" loading="lazy">
+              </div>
+              <div class="cuapts-carousel__slide whim-carousel__slide" data-caption="06  Customer profile">
+                <img src="../assets/whim-flow-6a.jpg" alt="Customer profile empty state prompting them to become a business owner" loading="lazy">
+                <img src="../assets/whim-flow-6b.jpg" alt="Customer Listings tab with empty placeholders" loading="lazy">
+                <img src="../assets/whim-flow-6c.jpg" alt="Customer Saved tab showing saved businesses" loading="lazy">
+              </div>
             </div>
-            <div class="whim-final-col">
-              <p class="whim-final-label">Business owner profile</p>
-              <video class="whim-final-video" src="../videos/whimbusinessprofile.MP4" autoplay loop muted playsinline></video>
+            <div class="cuapts-carousel__bar">
+              <p class="cuapts-carousel__caption" aria-live="polite">01  Logging in</p>
+              <span class="cuapts-carousel__count">1 / 6</span>
+              <button class="cuapts-carousel__btn" type="button" data-dir="-1" aria-label="Previous screen">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5"/><path d="M26 18L20 24L26 30"/></svg>
+              </button>
+              <button class="cuapts-carousel__btn" type="button" data-dir="1" aria-label="Next screen">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5"/><path d="M22 18L28 24L22 30"/></svg>
+              </button>
             </div>
           </div>
         </div>
@@ -301,7 +349,7 @@
 
       <div class="whim-body">
         <!-- Reflection -->
-        <section class="whim-section whim-section--reflection reveal">
+        <section class="whim-section whim-section--reflection reveal" id="reflection">
           <div class="whim-section-head">
             <p class="whim-eyebrow">Reflection</p>
             <h2 class="whim-h2">What did I learn?</h2>
@@ -345,6 +393,6 @@
       </div>
     </footer>
   </div>
-  <script src="../script.js"></script>
+  <script src="../script.js?v=3"></script>
 </body>
 </html>
