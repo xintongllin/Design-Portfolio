@@ -3889,14 +3889,18 @@ main,
   background: #fbf4f4;
   border-left: 10px solid #b94630;
   border-radius: 8px;
-  padding: 24px 27px 23px 31px;
+  min-height: 101px;
+  box-sizing: border-box;
+  padding: 24px 27px;
+  display: flex;
+  align-items: center;
 }
 
 .cuapts-hmw p {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 500;
   color: #000;
-  line-height: 1.35;
+  line-height: normal;
 }
 
 .cuapts-solution-frame {
@@ -4988,7 +4992,7 @@ main,
   }
 
   .cuapts-hmw p {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .garden-hero {
